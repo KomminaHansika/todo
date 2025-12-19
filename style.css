@@ -1,0 +1,122 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
+body {
+  font-family: 'Roboto', Arial, sans-serif;
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #f0f4f8;
+  color: #333;
+}
+
+h1 {
+  text-align: center;
+  color: #2c3e50;
+  margin-bottom: 30px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+}
+
+#taskInput, #categorySelect, #addTaskBtn {
+  padding: 12px 16px;
+  font-size: 16px;
+  border-radius: 6px;
+  border: 1.5px solid #ccc;
+  outline: none;
+  transition: border-color 0.3s ease;
+  margin-right: 10px;
+}
+
+#taskInput:focus, #categorySelect:focus {
+  border-color: #2980b9;
+  box-shadow: 0 0 6px rgba(41, 128, 185, 0.3);
+}
+
+#addTaskBtn {
+  background-color: #2980b9;
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+}
+
+#addTaskBtn:hover {
+  background-color: #1c5980;
+}
+
+.task {
+  background: white;
+  padding: 14px 20px;
+  margin: 8px 0;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.07);
+  transition: box-shadow 0.3s ease;
+}
+
+.task:hover {
+  box-shadow: 0 6px 14px rgba(0,0,0,0.12);
+}
+
+.task.done span {
+  text-decoration: line-through;
+  color: #999;
+  opacity: 0.7;
+  transition: color 0.3s ease, opacity 0.3s ease;
+}
+
+.categories {
+  margin-top: 30px;
+}
+
+.category-title {
+  font-weight: 700;
+  margin-top: 30px;
+  border-bottom: 2px solid #2980b9;
+  padding-bottom: 8px;
+  color: #2980b9;
+  font-size: 18px;
+  letter-spacing: 0.5px;
+}
+
+button.delete-btn {
+  background: #e74c3c;
+  border: none;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+}
+
+button.delete-btn:hover {
+  background: #c0392b;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  body {
+    margin: 20px 10px;
+    max-width: 100%;
+  }
+  #taskInput, #categorySelect, #addTaskBtn {
+    margin: 8px 0;
+    width: 100%;
+    box-sizing: border-box;
+  }
+  #addTaskBtn {
+    margin-top: 10px;
+  }
+  .task {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  button.delete-btn {
+    margin-top: 10px;
+    width: 100%;
+  }
+}
